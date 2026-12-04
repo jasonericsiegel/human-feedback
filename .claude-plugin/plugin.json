@@ -1,0 +1,5 @@
+{
+  "name": "human-feedback",
+  "description": "Turns a plan, report, spec or mockup you made into a local page where the user leaves doc comments and emoji reactions beside the words, then pastes them back so you answer each one in the next version.",
+  "version": "1.165.1"
+}
